@@ -40,5 +40,5 @@ const handle = [...handles][0];
 const edition = "boost-x-daily-20261217-2000";
 console.log(edition + " entry ok");
 console.log("account @" + handle + " posts " + posts.length);
-for (const id of [...ids].sort()) console.log("post " + id);
-console.log("play makefun-granite-quiver-bagpipe");
+for (const id of [...ids].sort()) console.log("quote post " + id);
+console.log("play code makefun-granite-quiver-bagpipe");
